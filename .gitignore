@@ -1,0 +1,8 @@
+.venv/
+pcdoctor/.venv/
+**/site-packages/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.sqlite*
+*.db

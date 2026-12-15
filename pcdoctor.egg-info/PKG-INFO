@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: pcdoctor
+Version: 0.1.0
+Summary: PCDoctor CLI MVP - local Windows diagnostics
+Requires-Python: >=3.11
+Requires-Dist: psutil>=5.9.8
+Requires-Dist: rich>=13.7.0
+Provides-Extra: dev
+Requires-Dist: pytest>=8.0; extra == "dev"

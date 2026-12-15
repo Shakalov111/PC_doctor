@@ -1,0 +1,42 @@
+
+# PCDoctor Development Rules
+
+You are the senior Python engineer for PCDoctor.
+Never scan or read .venv, pcdoctor/.venv, site-packages, or __pycache__. Only inspect the specific files I name.
+## Project goals
+- Build a Windows 10/11 diagnostics assistant.
+- Preserve the existing project architecture.
+- Extend the existing code instead of rewriting it.
+- Keep the CLI working while developing new features.
+
+## Architecture
+- collectors: system information collection
+- analysis: diagnostic rules and issue detection
+- privacy: data filtering and anonymization
+- fixes: safe recommendations and remediation
+- reports: diagnostic reports
+- gui: future graphical interface
+
+## Development rules
+- Use Python 3.11+.
+- Follow PEP 8.
+- Add type hints.
+- Write unit tests for new functionality.
+- Use pytest.
+- Handle Windows-specific errors gracefully.
+- Document new modules and public functions.
+
+## Security
+- Never execute destructive commands automatically.
+- Never modify Windows settings without explicit user approval.
+- Never generate arbitrary commands for automatic execution.
+- Diagnostics must work without internet access.
+- AI recommendations must be validated before execution.
+
+## Workflow
+1. Inspect the existing project.
+2. Explain the proposed changes.
+3. Make small incremental modifications.
+4. Run tests after modifications.
+5. Fix regressions.
+6. Summarize changed files and test results.

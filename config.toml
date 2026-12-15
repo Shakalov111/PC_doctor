@@ -1,0 +1,20 @@
+[ai]
+provider = "gemini"
+base_url = "https://generativelanguage.googleapis.com/v1beta/openai/"
+model = "gemini-1.5-flash"
+enabled = 1
+
+[rules]
+disk_warning_percent = 90.0
+ram_free_warning_percent = 10.0
+cpu_warning_percent = 90.0
+cpu_temperature_warning_c = 85.0
+repeated_event_count = 5
+
+[safety]
+require_confirmation = true
+auto_execute_low_risk = 1
+dry_run = false
+
+[storage]
+data_dir = "%APPDATA%\\PCDoctor"
